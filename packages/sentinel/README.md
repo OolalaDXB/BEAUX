@@ -7,8 +7,10 @@ lot 3, 2026-11-07). **La source est ce dossier, `packages/sentinel` de
 [OolalaDXB/BEAUX](https://github.com/OolalaDXB/BEAUX)** (depuis le 2026-12-02) :
 c'est ici que se trouve la version prête à installer, et un hôte en garde une
 COPIE FIGÉE, jamais modifiée sur place. Le dépôt public
-[OolalaDXB/sentinel](https://github.com/OolalaDXB/sentinel) s'est arrêté au
-schéma 004 (2026-11-08) : il n'est plus la référence.
+[OolalaDXB/sentinel](https://github.com/OolalaDXB/sentinel) (licence Apache-2.0)
+est une PUBLICATION de ce dossier, jamais une source : le commit de BEAUX
+publié est dans son `UPSTREAM.json`. Un changement se fait ici, puis se
+republie.
 
 ## Installer dans un nouvel hôte
 
