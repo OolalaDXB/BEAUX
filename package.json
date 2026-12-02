@@ -1,7 +1,7 @@
 {
   "name": "beaux",
   "private": true,
-  "description": "BEAU building blocks: BEAU PH (payments) and FactureX (e-invoicing), shared by Oolala's products.",
+  "description": "BEAU building blocks: BEAU PH (payments), FactureX (e-invoicing) and Sentinel (monitoring), shared by Oolala's products.",
   "type": "module",
   "workspaces": [
     "packages/*"
@@ -10,10 +10,12 @@
     "node": ">=22.18"
   },
   "scripts": {
-    "test": "npm run test:ph && npm run test:facture",
+    "test": "npm run test:ph && npm run test:facture && npm run test:sentinel",
     "test:ph": "node packages/ph/tests/imports.test.mjs && node packages/ph/tests/webhook-signature.test.mjs && node packages/ph/tests/stripe-embedded.test.mjs && node packages/ph/tests/operator-readiness.test.mjs && node packages/ph/tests/cancellations.test.mjs && node packages/ph/tests/paypal.test.mjs",
     "test:ph:db": "bash packages/ph/scripts/db-test.sh",
-    "test:facture": "tsc -p packages/facture && tsc -p packages/facture/tsconfig.loose.json && vitest run --root packages/facture"
+    "test:facture": "tsc -p packages/facture && tsc -p packages/facture/tsconfig.loose.json && vitest run --root packages/facture",
+    "test:sentinel": "tsc -p packages/sentinel && vitest run --root packages/sentinel",
+    "test:sentinel:db": "bash packages/sentinel/scripts/db-test.sh"
   },
   "devDependencies": {
     "vitest": "^3.2.4",
